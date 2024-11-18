@@ -33,6 +33,7 @@ None
 # What will you do Tomorrow?
 
 1. Pascal AI - Open AI & Cortex Analyst - User Interaction and Human-like Responses
+2. Pascal - Mobile View - Chat Feed Module (Functions and Design)
 
 
 
