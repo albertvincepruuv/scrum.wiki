@@ -23,14 +23,25 @@ None
 # What will you do today?
 
 1. Pascal AI - Open AI & Cortex Analyst - User Interaction and Human-like Responses
+   - Wrapped Cortex Analyst with Open AI ✅ 
+   - Able to respond in an conversional manner ✅ 
+   - Able to answer simple arithmetic operations ✅ 
+   - Able to assess if the prompt message is valid to be passed in Cortex Analyst ✅ 
+   - Instead of returning company id return the company name 🔍 
 2. Pascal - Mobile View - Chat Feed Module (Functions and Design) (Using Cursor AI)
-3. Current Pipeline + Categories Review + 1st Click Pipeline Review
-4. Address Deployment Issue
+   - Format Numbers instead of returning null
+3. Address Deployment Issue in Mobile QA ✅ 
+4. Research on Pluralsight about Prompt Engineering ✅ 
 
 
 # What will you do Tomorrow?
 
-
+1. Pascal AI - Cortex AI & Cortex Analyst - Chaining and Context Management
+   - Use previous chats to use as context 
+   - Users can ask a follow up question on previous chats
+   - Instead of returning company id return the company name
+2. Pascal - Mobile View - Chat Feed Module (Functions and Design)
+3. Pascal - Mobile View - Header UI and Functions
 
 
 
