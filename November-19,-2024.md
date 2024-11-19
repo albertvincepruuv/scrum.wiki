@@ -28,6 +28,7 @@ None
    - Able to answer simple arithmetic operations ✅ 
    - Able to assess if the prompt message is valid to be passed in Cortex Analyst ✅ 
    - Instead of returning company id return the company name 🔍 
+   - Tried to use the Semantic Model as reference for Open 🟥 (Looking for alternative way because this is costly)
 2. Pascal - Mobile View - Chat Feed Module (Functions and Design) (Using Cursor AI)
    - Format Numbers instead of returning null
 3. Address Deployment Issue in Mobile QA ✅ 
