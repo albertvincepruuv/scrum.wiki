@@ -4,7 +4,7 @@
 
 First Daily Scrum in the team
 
-# What did you complete yesterday? 
+# What did you complete last November 8? 
 
 1. PRUUV-1674 Pascal AI - Cortex AI & Cortex Analyst (Create Conversational Flow diagram) ✅ 
 2. Pascal - AI Core Integration - Setup OpenAI into Pruuv Backend ✅ 
