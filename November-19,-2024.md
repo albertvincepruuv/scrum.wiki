@@ -33,6 +33,7 @@ None
    - Format Numbers instead of returning null
 3. Address Deployment Issue in Mobile QA ✅ 
 4. Research on Pluralsight about Prompt Engineering ✅ 
+5. Manage branches in Pruuv PWA App ✅ 
 
 
 # What will you do Tomorrow?
