@@ -29,7 +29,7 @@ None
 2. Pascal - Mobile View - Chat Feed Module (Functions and Design) ✅
 3. Pascal - Mobile View - Header UI and Functions ✅
 4. Prepare for Sprint Planning (Break down tasks into much smaller) ✅
-5. Explore more on Cursor AI by Developing Mobile Sidebar UI
+5. Explore more on Cursor AI by Developing Mobile Sidebar UI ⌛ 
 
 
 # What will you do Tomorrow?
