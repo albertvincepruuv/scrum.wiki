@@ -36,3 +36,6 @@ None
 
 # What will you do Tomorrow?
 
+1. Open AI Assistant Integration (Use Previous Chat as context for the new inquiry)
+2. Pascal Mobile View - Sidebar 
+
