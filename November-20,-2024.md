@@ -30,6 +30,7 @@ None
 3. Pascal - Mobile View - Header UI and Functions ✅
 4. Prepare for Sprint Planning (Break down tasks into much smaller) ✅
 5. Explore more on Cursor AI by Developing Mobile Sidebar UI ⌛ 
+6. Meeting with Ed regarding API Caching implementation ⏸️ 
 
 
 # What will you do Tomorrow?
