@@ -20,14 +20,18 @@ None
 
 # What will you do today?
 
-1. Open AI Assistant Integration 
-   (Use Previous Chat as context for the new inquiry)
-   (Prepare/Configure Open AI to Query Outside Events)
-2. Pascal AI to UAT
-3. Categories Review Meeting
+1. Open AI Assistant Integration ✅ 
+   - Apply chat threading to refer previous chat as context for the new message ✅ 
+   - Configure Open AI Assistant instructions to refer previous chat as context for the new inquiry passed to CA
+   - Wrap the response from CA to Open AI to include it is thread
+2. Deploy Pascal AI to UAT ✅ 
+3. Categories Review Meeting ✅ 
 
 
 # What will you do Tomorrow?
 
+1. Open AI Assistant Integration 
+   - Configure Open AI Assistant instructions to refer previous chat as context for the new inquiry passed to CA
+   - Wrap the response from CA to Open AI to include it is thread
 
 
