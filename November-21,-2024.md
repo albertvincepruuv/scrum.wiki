@@ -24,7 +24,7 @@ None
    (Use Previous Chat as context for the new inquiry)
    (Prepare/Configure Open AI to Query Outside Events)
 2. Pascal AI to UAT
-3. Categories Review
+3. Categories Review Meeting
 
 
 # What will you do Tomorrow?
