@@ -20,8 +20,17 @@ None
 # What will you do today?
 
 1. Clean Up API and Deploy to Prod
-2. Create the UserQuestion and UserAnswer models in Snowflake(Directly save and update)
-3. Deploy again for UserQuestion and UserAnswer
+   - Fixed Date issue when inquiring about today's report but open ai uses last year's date ✅ 
+   - Ensured that Company ID will be used as filter by instruction OPen AI to always generate prompt with company filter ✅ 
+   - Fixed issues about returning data such as Date or Decimal, it causes error when returning it ✅ 
+   - Investigate and Addressed issues when Cortex Analyst is overloaded, must return the user with a proper message ✅ 
+   - Filtered response to exclude returning company id in the suggested queries ✅ 
+2. Deployed Latest Changes in Pascal in Prod ✅ 
+3. Store Messages into User's account using Snowflake Database
+   - Create Table in SF
+   - Implement a module SF Call to Save thread id there
+   - Implement a module to retrieve the thread id when the user logs in
+   - Implement a module in Front End to Display the previous message
 
 
 # What will you do Tomorrow?
