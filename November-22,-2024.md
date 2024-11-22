@@ -31,9 +31,16 @@ None
    - Implement a module SF Call to Save thread id there
    - Implement a module to retrieve the thread id when the user logs in
    - Implement a module in Front End to Display the previous message
+4. Rating Module of Answers 
 
+# What will you do next?
 
-# What will you do Tomorrow?
+1. Store Messages into User's account using Snowflake Database
+   - Create Table in SF
+   - Implement a module SF Call to Save thread id there
+   - Implement a module to retrieve the thread id when the user logs in
+   - Implement a module in Front End to Display the previous message
+2. Rating Module of Answers 
 
 
 
