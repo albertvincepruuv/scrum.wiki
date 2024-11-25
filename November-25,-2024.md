@@ -19,7 +19,6 @@ First Daily Scrum in the team
    - Implement a module SF Call to Save thread id there ✅ 
    - Implement a module to retrieve the thread id when the user logs in ✅ 
    - Implement a module in Front End to Display the previous message ✅ 
-4. Rating Module of Answers 
 
 # Anything blocking your progress?
 
