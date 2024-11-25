@@ -42,9 +42,9 @@ None
 1. Pascal
    - Fix Displaying of Answers when the data is loaded from the thread
    - Fix Thread Locking issue in production
-   - Fix Font Assets Not Found (last item to done)
    - Fix Scrolling issue when opening it on mobile
    - Test PWA in Mobile Devices
+   - Fix Font Assets Not Found (last item to be worked on)
    - Rating Module for the Answers
    - User Interface Fixes/Development 
 
