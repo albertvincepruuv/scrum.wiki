@@ -28,12 +28,13 @@ None
 # What will you do today?
 
 1. Pascal Fix Issues
-   - Fix Issue in Safari where it logouts in m.pruuv.com, qa-m.pruuv.com
-   - Fix Thread Locking issue in production
+   - Fix Issue in Safari where it logouts in m.pruuv.com, qa-m.pruuv.com ✅ 
+   - Replace Activity Ads CRM > Sales funnel Activity, activity_ads_crm.yaml > sales_funnel_activity.yaml ✅ 
+   - Check and Verify Instructions across QA, UAT and Prod ✅ 
+   - Capture 500/502/503 errors in Production ✅ 
+   - Fix AI inconsistent responses
    - Fix Displaying of Answers when the data is loaded from the thread
-   - Check and Verify Instructions across QA, UAT and Prod
-   - Capture 502/503 errors in Production
-   - Verify Answers from Response AI
+   - Fix Thread Locking issue in production
    - Fix Font Assets Not Found (last item to done)
 
 # What will you do next?
