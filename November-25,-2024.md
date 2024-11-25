@@ -35,7 +35,7 @@ None
    - Fix Displaying of Answers when the data is loaded from the thread
    - Fix Thread Locking issue in production
    - Fix Font Assets Not Found (last item to done)
-2. Cursor AI Demo Session
+2. Cursor AI Demo Session ✅ 
 
 # What will you do next?
 
