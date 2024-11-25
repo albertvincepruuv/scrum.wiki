@@ -28,7 +28,7 @@ None
 
 1. Pascal Fix Issues
    - Fix Issue in Safari where it logouts in m.pruuv.com, qa-m.pruuv.com ✅ 
-   - Replace Activity Ads CRM > Sales funnel Activity, activity_ads_crm.yaml > sales_funnel_activity.yaml ✅ 
+   - Replace Activity Ads CRM > Sales funnel Activity, activity_ads_crm.yaml > sales_funnel_activity.yaml, Deploy QA, UAT, Prod ✅ 
    - Check and Verify Instructions across QA, UAT and Prod ✅ 
    - Capture 500/502/503 errors in Production ✅ 
    - Fix AI inconsistent responses
