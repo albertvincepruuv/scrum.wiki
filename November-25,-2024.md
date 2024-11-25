@@ -31,10 +31,10 @@ None
    - Fix Issue in Safari where it logouts in m.pruuv.com, qa-m.pruuv.com
    - Fix Thread Locking issue in production
    - Fix Displaying of Answers when the data is loaded from the thread
-   - Fix Font Assets Not Found
    - Check and Verify Instructions across QA, UAT and Prod
    - Capture 502/503 errors in Production
    - Verify Answers from Response AI
+   - Fix Font Assets Not Found (last item to done)
 
 # What will you do next?
 
