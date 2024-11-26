@@ -29,7 +29,7 @@ None
      - Gather user threads and observe for pattern on the responses ✅  
      - Investigate and Address Pascal Response, Explored Cortex Analyst to restrict returning data ⏳ 
    - Wrote Unit Test (Pascal API), Setup virtual env local to test the unit test ⏳ 
-   - Gather feedback from Users on Pascal    
+   - Gather user feedback on Pascal usage
 
 # What will you do next?
 
