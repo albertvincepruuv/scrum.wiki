@@ -21,18 +21,26 @@ None
 # What will you do today?
 
 1. Pascal
-   - Investigate and Address Pascal Response
-   - Prompt Engineering
-   - Unit Test 
-   - Fix Displaying of Answers when the data is loaded from the thread
-   - Fix Thread Locking issue in production
-   - Fix Scrolling issue when opening it on mobile
-   - Test PWA in Mobile Devices
-   - Fix Font Assets Not Found (last item to be worked on)
-   - Rating Module for the Answers
-   - User Interface Fixes/Development 
+   - Meeting: Company ID API Key Generation, AWS Docker Image Maintenance ✅ 
+   - Created Documentation for the Known Issues (AWS No Space issue, CORS header issue) ✅ 
+   - Organized Open AI Instructions in the Pascal Repo ✅
+   - Research
+     - Setup Postman to get threads ✅ 
+     - Gather user threads and observe for pattern on the responses ✅  
+     - Investigate and Address Pascal Response, Explored Cortex Analyst to restrict returning data ⏳ 
+   - Wrote Unit Test (Pascal API), Setup virtual env local to test the unit test ⏳ 
+   - Gather feedback from Users on Pascal    
 
 # What will you do next?
+
+   - Pascal - Address the Feedbacks from the User
+   - Investigate and Address Pascal Response, Explored Cortex Analyst to restrict returning data ⏳ 
+   - Fix Displaying of Answers when the data is loaded from the thread
+   - Rating Module for the Answers
+   - Fix Thread Locking issue in production
+   - Fix Scrolling issue when opening it on mobile
+   - User Interface Fixes/Development 
+   - Fix Font Assets Not Found (last item to be worked on)
 
 
 
