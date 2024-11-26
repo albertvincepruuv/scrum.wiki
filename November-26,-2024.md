@@ -21,7 +21,7 @@ None
 # What will you do today?
 
 1. Pascal
-   - Address Pascal Response
+   - Investigate and Address Pascal Response
    - Prompt Engineering
    - Unit Test 
    - Fix Displaying of Answers when the data is loaded from the thread
