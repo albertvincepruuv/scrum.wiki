@@ -23,6 +23,8 @@ First Daily Scrum in the team
   - Accuracy Testing on AI
   - Error handling
   - Testing and Finishing touches on the code and on the User interface
+
+- Chart in ChatFeed correct loading of data from Threads and Response
   
 
 # What will you do next?
