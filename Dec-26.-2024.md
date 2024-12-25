@@ -26,6 +26,7 @@ First Daily Scrum in the team
 
 - Chart in ChatFeed correct loading of data from Threads and Response
 - Bar Chart Fix
+- ChatFeed Text Problem Update All
   
 
 # What will you do next?
