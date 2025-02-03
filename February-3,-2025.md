@@ -23,6 +23,7 @@
   - UI Nitty Gritty refinements
   - clean up code, modularize dumb components into separate files, prep for unit tests, and enforce clean code standards
   - Work Mobile responsiveness refinements
+  - Meeting with Team - Campaign Heirachy Overview
 
 # What will you do next?
   - Refine Stat Card Design
