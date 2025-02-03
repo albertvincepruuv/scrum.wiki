@@ -25,7 +25,8 @@
   - Work Mobile responsiveness refinements
 
 # What will you do next?
-  - Work Mobile responsiveness refinements
+  - Refine Stat Card Design
+  - Continue on making Mobile Responsiveness and Native Feel
   - Unit test
   
     
