@@ -2,7 +2,7 @@
 
 ## February 27, 2025
 
-### What did you complete last week?
+### What did you complete last day?
 
 #### Pascal
 - Make an Interface for Viewing
