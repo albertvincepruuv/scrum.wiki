@@ -2,7 +2,7 @@
 
 ## February 26, 2025
 
-### What did you complete last week?
+### What did you complete last day?
 
 #### Pascal
 - Research methods to improve the speed of SQL generation by Pascal.
